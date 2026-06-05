@@ -24,6 +24,6 @@ jobs:
 
       # Step 4: Run Tests
        - name: Run tests 
-         run: pytest
+         run: PYTHONPATH=. pytest
          
            
