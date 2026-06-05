@@ -22,7 +22,7 @@ jobs:
        - name: Install dependencies
          run: pip install pytest
 
-      # Step 4: Run tests
+      # Step 4: Run Tests
        - name: Run tests 
          run: pytest
          
